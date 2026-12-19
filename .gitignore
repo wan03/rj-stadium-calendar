@@ -1,0 +1,4 @@
+# local test runs; the hosted feeds live in docs/ (written by the daily job)
+public/
+__pycache__/
+*.log

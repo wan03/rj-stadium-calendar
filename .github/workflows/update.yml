@@ -1,0 +1,33 @@
+name: Update calendars
+
+on:
+  schedule:
+    - cron: "15 10 * * *"   # daily, ~5-6 am Tampa time
+  workflow_dispatch: {}      # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendars
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build feeds
+        run: python3 build_feeds.py --out docs
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update calendars $(date -u +%Y-%m-%d)"
+            git push
+          fi
