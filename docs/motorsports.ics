@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rj-stadium-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RJ Stadium – Motorsports & Monster Jam
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:supercross-2627-20270206@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:Supercross – start time TBD
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:February 6\, 2027 Parking lots 1\, 2\, 5\, & 6 Open: tbd all ot
+ her parking lots open: tbd Fan Fest: tbd Doors Open: tbd Event Start: tbd 
+ Fan fest is located inside the stadium\, enter through Gate b or Suzuki Ma
+ rine Gate track map\n\nEvent page: https://raymondjamesstadium.com/supercr
+ oss-2627
+URL:https://raymondjamesstadium.com/supercross-2627
+CATEGORIES:motorsports
+END:VEVENT
+BEGIN:VEVENT
+UID:monster-jam-21327-20270213@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270213T220000Z
+DTEND:20270214T010000Z
+SUMMARY:Monster Jam
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:February 13\, 2027 South LOTS OPEN: 10:30 am pit party (Lot 5/7
+ ) early entry: 11:30 am pit party (lot 5/7) open: 12:30 pm north lots open
+ : 1:00 pm GATES OPEN: 3:30 pm show START: 5:00 pm\n\nEvent page: https://r
+ aymondjamesstadium.com/monster-jam-21327
+URL:https://raymondjamesstadium.com/monster-jam-21327
+CATEGORIES:motorsports
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monster Jam starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monster Jam starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:monster-jam-21427-20270214@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270214T190000Z
+DTEND:20270214T220000Z
+SUMMARY:Monster Jam
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:February 14\, 2027 south LOTS OPEN: 9:30 am pit party (lot 5/7)
+ : 10:30 am north lots open: 11:30 am GATES OPEN: 12:30 pm Show START: 2:00
+  pm\n\nEvent page: https://raymondjamesstadium.com/monster-jam-21427
+URL:https://raymondjamesstadium.com/monster-jam-21427
+CATEGORIES:motorsports
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monster Jam starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monster Jam starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

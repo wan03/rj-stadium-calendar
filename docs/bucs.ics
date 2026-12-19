@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rj-stadium-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RJ Stadium – Bucs
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bucs-vs-saints-2026-20261220@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Bucs vs Saints
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:december 20\, 2026 Parking: 9:30 am Team Store: 9:30 am Ticket 
+ Office: 10:00 am Suite & Club Gates: 10:30 am Gates: 11:30 am Kickoff: 1:0
+ 0 pm\n\nEvent page: https://raymondjamesstadium.com/bucs-vs-saints-2026
+URL:https://raymondjamesstadium.com/bucs-vs-saints-2026
+CATEGORIES:bucs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bucs vs Saints starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bucs vs Saints starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bucs-vs-rams-2026-20270103@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Bucs vs Rams – start time TBD
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:January 3\, 2027 Parking: TBD team store: tbd ticket office: tb
+ d Club/Suite Doors: TBD Gates: TBD Kickoff: TBD\n\nEvent page: https://ray
+ mondjamesstadium.com/bucs-vs-rams-2026
+URL:https://raymondjamesstadium.com/bucs-vs-rams-2026
+CATEGORIES:bucs
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rj-stadium-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RJ Stadium – College football
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:reliaquest-123126-20261231@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20261231T170000Z
+DTEND:20261231T200000Z
+SUMMARY:ReliaQuest
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:DECEMBER 31\, 2026 Parking Lots Open: 8:00 am Ticket office ope
+ n: 9:00 am Bowl bash: 9:00 am Gates Open: 10:30 am Kickoff: 12:00 PM CLICK
+  HERE FOR MORE INFORMATION\n\nEvent page: https://raymondjamesstadium.com/
+ reliaquest-123126
+URL:https://raymondjamesstadium.com/reliaquest-123126
+CATEGORIES:college-football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ReliaQuest starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ReliaQuest starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

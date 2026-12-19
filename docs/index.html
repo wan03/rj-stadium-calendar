@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raymond James Stadium calendars</title>
+<style>
+ body{font:17px/1.45 -apple-system,system-ui,sans-serif;max-width:34rem;margin:2rem auto;padding:0 1rem;color:#222}
+ a.cal{display:block;padding:.9rem 1rem;margin:.6rem 0;border-radius:.7rem;background:#f2f2f5;color:#c8102e;text-decoration:none;font-weight:600}
+ small{color:#666} li{margin:.3rem 0}
+</style></head><body>
+<h1>Raymond James Stadium events</h1>
+<p>Tap a calendar to add it to your iPhone. Add only the ones you want; each
+shows up as its own calendar you can switch on and off.</p>
+<a class="cal" href="all.ics">Raymond James Stadium – All events <small>(13 upcoming)</small></a>
+<a class="cal" href="bucs.ics">RJ Stadium – Bucs <small>(2 upcoming)</small></a>
+<a class="cal" href="college-football.ics">RJ Stadium – College football <small>(1 upcoming)</small></a>
+<a class="cal" href="concerts.ics">RJ Stadium – Concerts &amp; festivals <small>(6 upcoming)</small></a>
+<a class="cal" href="motorsports.ics">RJ Stadium – Motorsports &amp; Monster Jam <small>(3 upcoming)</small></a>
+<a class="cal" href="other.ics">RJ Stadium – Other events <small>(1 upcoming)</small></a>
+<h2>Get the 3-hour and 1-hour alerts</h2>
+<ol>
+ <li>After subscribing, open <b>Settings → Apps → Calendar → Accounts → Subscribed Calendars</b> and tap the calendar.</li>
+ <li>Turn <b>Remove Alerts</b> off. (iPhone strips alerts from subscribed calendars unless you do this.)</li>
+</ol>
+<p><small>Updated daily from raymondjamesstadium.com. Last update: Dec 19, 2026 8:58 AM.
+13 upcoming events. Events whose time isn't announced yet show as all-day
+"start time TBD" until the stadium posts it. Not affiliated with Raymond James
+Stadium or the Tampa Sports Authority.</small></p>
+<script>
+ for (const a of document.querySelectorAll('a.cal')) {
+   const u = new URL(a.getAttribute('href'), location.href);
+   a.href = 'webcal://' + u.host + u.pathname;
+ }
+</script>
+</body></html>

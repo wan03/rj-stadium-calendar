@@ -1,0 +1,148 @@
+[
+ {
+  "id": "bucs-vs-saints-2026",
+  "title": "Bucs vs Saints",
+  "type": "bucs",
+  "days": [
+   "2026-12-20"
+  ],
+  "start": "13:00",
+  "url": "https://raymondjamesstadium.com/bucs-vs-saints-2026",
+  "details": "december 20, 2026 Parking: 9:30 am Team Store: 9:30 am Ticket Office: 10:00 am Suite & Club Gates: 10:30 am Gates: 11:30 am Kickoff: 1:00 pm"
+ },
+ {
+  "id": "reliaquest-123126",
+  "title": "ReliaQuest",
+  "type": "college-football",
+  "days": [
+   "2026-12-31"
+  ],
+  "start": "12:00",
+  "url": "https://raymondjamesstadium.com/reliaquest-123126",
+  "details": "DECEMBER 31, 2026 Parking Lots Open: 8:00 am Ticket office open: 9:00 am Bowl bash: 9:00 am Gates Open: 10:30 am Kickoff: 12:00 PM CLICK HERE FOR MORE INFORMATION"
+ },
+ {
+  "id": "bucs-vs-rams-2026",
+  "title": "Bucs vs Rams",
+  "type": "bucs",
+  "days": [
+   "2027-01-03"
+  ],
+  "start": null,
+  "url": "https://raymondjamesstadium.com/bucs-vs-rams-2026",
+  "details": "January 3, 2027 Parking: TBD team store: tbd ticket office: tbd Club/Suite Doors: TBD Gates: TBD Kickoff: TBD"
+ },
+ {
+  "id": "supercross-2627",
+  "title": "Supercross",
+  "type": "motorsports",
+  "days": [
+   "2027-02-06"
+  ],
+  "start": null,
+  "url": "https://raymondjamesstadium.com/supercross-2627",
+  "details": "February 6, 2027 Parking lots 1, 2, 5, & 6 Open: tbd all other parking lots open: tbd Fan Fest: tbd Doors Open: tbd Event Start: tbd Fan fest is located inside the stadium, enter through Gate b or Suzuki Marine Gate track map"
+ },
+ {
+  "id": "monster-jam-21327",
+  "title": "Monster Jam",
+  "type": "motorsports",
+  "days": [
+   "2027-02-13"
+  ],
+  "start": "17:00",
+  "url": "https://raymondjamesstadium.com/monster-jam-21327",
+  "details": "February 13, 2027 South LOTS OPEN: 10:30 am pit party (Lot 5/7) early entry: 11:30 am pit party (lot 5/7) open: 12:30 pm north lots open: 1:00 pm GATES OPEN: 3:30 pm show START: 5:00 pm"
+ },
+ {
+  "id": "monster-jam-21427",
+  "title": "Monster Jam",
+  "type": "motorsports",
+  "days": [
+   "2027-02-14"
+  ],
+  "start": "14:00",
+  "url": "https://raymondjamesstadium.com/monster-jam-21427",
+  "details": "February 14, 2027 south LOTS OPEN: 9:30 am pit party (lot 5/7): 10:30 am north lots open: 11:30 am GATES OPEN: 12:30 pm Show START: 2:00 pm"
+ },
+ {
+  "id": "hondo-rodeo-2027-2",
+  "title": "Hondo Rodeo",
+  "type": "other",
+  "days": [
+   "2027-02-26",
+   "2027-02-27",
+   "2027-02-28"
+  ],
+  "start": "18:00",
+  "url": "https://raymondjamesstadium.com/hondo-rodeo-2027-2",
+  "details": "February 26-28, 2027 LOTS OPEN: 11:30 am street festival: 12:00 pm to 6:00 pm GATES OPEN: 5:00 pm event start: 6:00 pm"
+ },
+ {
+  "id": "breakaway-festival-2027",
+  "title": "Breakaway Festival",
+  "type": "concerts",
+  "days": [
+   "2027-04-16",
+   "2027-04-17"
+  ],
+  "start": null,
+  "url": "https://raymondjamesstadium.com/breakaway-festival-2027",
+  "details": "APRIL 16-17, 2027 lots open: tbd ticket office opens: tbd Gates open: tbd show start: tbd"
+ },
+ {
+  "id": "kenny-chesney-42427",
+  "title": "Kenny Chesney",
+  "type": "concerts",
+  "days": [
+   "2027-04-24"
+  ],
+  "start": "16:30",
+  "url": "https://raymondjamesstadium.com/kenny-chesney-42427",
+  "details": "April 24, 2027 LOTS OPEN: 10:00 am GATES OPEN: 3:30 pm SHOW START: 4:30 pm"
+ },
+ {
+  "id": "noah-kahan-42927",
+  "title": "Noah Kahan",
+  "type": "concerts",
+  "days": [
+   "2027-04-29"
+  ],
+  "start": "18:30",
+  "url": "https://raymondjamesstadium.com/noah-kahan-42927",
+  "details": "april 29, 2027 parking LOTS: 3:00 pm ticket office: 3:00 pm GATES: 5:00 pm SHOW START: 6:30 pm"
+ },
+ {
+  "id": "morgan-wallen-61127",
+  "title": "Morgan Wallen",
+  "type": "concerts",
+  "days": [
+   "2027-06-11"
+  ],
+  "start": "17:30",
+  "url": "https://raymondjamesstadium.com/morgan-wallen-61127",
+  "details": "June 11, 2027 parking LOTS: 1:00 pm ticket office: 1:00 pm GATES: 4:30 pm SHOW START: 5:30 pm"
+ },
+ {
+  "id": "morgan-wallen-61227",
+  "title": "Morgan Wallen",
+  "type": "concerts",
+  "days": [
+   "2027-06-12"
+  ],
+  "start": "17:30",
+  "url": "https://raymondjamesstadium.com/morgan-wallen-61227",
+  "details": "june 12, 2027 ticket office: 1:00 pm parking LOTS: 1:00 pm GATES: 4:30 pm SHOW START: 5:30 pm"
+ },
+ {
+  "id": "forrest-frank-7927",
+  "title": "Forrest Frank",
+  "type": "concerts",
+  "days": [
+   "2027-07-09"
+  ],
+  "start": "19:00",
+  "url": "https://raymondjamesstadium.com/forrest-frank-7927",
+  "details": "july 9, 2027 parking LOTS: 4:00 pm ticket office: tbd GATES: 5:30 pm SHOW START: 7:00 pm"
+ }
+]

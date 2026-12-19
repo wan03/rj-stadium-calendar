@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rj-stadium-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RJ Stadium – Other events
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:hondo-rodeo-2027-2-20270226@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270226T230000Z
+DTEND:20270227T020000Z
+SUMMARY:Hondo Rodeo (day 1 of 3)
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:February 26-28\, 2027 LOTS OPEN: 11:30 am street festival: 12:0
+ 0 pm to 6:00 pm GATES OPEN: 5:00 pm event start: 6:00 pm\n\nEvent page: ht
+ tps://raymondjamesstadium.com/hondo-rodeo-2027-2
+URL:https://raymondjamesstadium.com/hondo-rodeo-2027-2
+CATEGORIES:other
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hondo Rodeo starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hondo Rodeo starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hondo-rodeo-2027-2-20270227@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270227T230000Z
+DTEND:20270228T020000Z
+SUMMARY:Hondo Rodeo (day 2 of 3)
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:February 26-28\, 2027 LOTS OPEN: 11:30 am street festival: 12:0
+ 0 pm to 6:00 pm GATES OPEN: 5:00 pm event start: 6:00 pm\n\nEvent page: ht
+ tps://raymondjamesstadium.com/hondo-rodeo-2027-2
+URL:https://raymondjamesstadium.com/hondo-rodeo-2027-2
+CATEGORIES:other
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hondo Rodeo starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hondo Rodeo starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hondo-rodeo-2027-2-20270228@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270228T230000Z
+DTEND:20270301T020000Z
+SUMMARY:Hondo Rodeo (day 3 of 3)
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:February 26-28\, 2027 LOTS OPEN: 11:30 am street festival: 12:0
+ 0 pm to 6:00 pm GATES OPEN: 5:00 pm event start: 6:00 pm\n\nEvent page: ht
+ tps://raymondjamesstadium.com/hondo-rodeo-2027-2
+URL:https://raymondjamesstadium.com/hondo-rodeo-2027-2
+CATEGORIES:other
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hondo Rodeo starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hondo Rodeo starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

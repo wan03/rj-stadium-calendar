@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rj-stadium-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RJ Stadium – Concerts & festivals
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:breakaway-festival-2027-20270416@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+TRANSP:TRANSPARENT
+SUMMARY:Breakaway Festival (day 1 of 2) – start time TBD
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:APRIL 16-17\, 2027 lots open: tbd ticket office opens: tbd Gate
+ s open: tbd show start: tbd\n\nEvent page: https://raymondjamesstadium.com
+ /breakaway-festival-2027
+URL:https://raymondjamesstadium.com/breakaway-festival-2027
+CATEGORIES:concerts
+END:VEVENT
+BEGIN:VEVENT
+UID:breakaway-festival-2027-20270417@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:Breakaway Festival (day 2 of 2) – start time TBD
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:APRIL 16-17\, 2027 lots open: tbd ticket office opens: tbd Gate
+ s open: tbd show start: tbd\n\nEvent page: https://raymondjamesstadium.com
+ /breakaway-festival-2027
+URL:https://raymondjamesstadium.com/breakaway-festival-2027
+CATEGORIES:concerts
+END:VEVENT
+BEGIN:VEVENT
+UID:kenny-chesney-42427-20270424@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270424T203000Z
+DTEND:20270424T233000Z
+SUMMARY:Kenny Chesney
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:April 24\, 2027 LOTS OPEN: 10:00 am GATES OPEN: 3:30 pm SHOW ST
+ ART: 4:30 pm\n\nEvent page: https://raymondjamesstadium.com/kenny-chesney-
+ 42427
+URL:https://raymondjamesstadium.com/kenny-chesney-42427
+CATEGORIES:concerts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kenny Chesney starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kenny Chesney starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:noah-kahan-42927-20270429@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270429T223000Z
+DTEND:20270430T013000Z
+SUMMARY:Noah Kahan
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:april 29\, 2027 parking LOTS: 3:00 pm ticket office: 3:00 pm GA
+ TES: 5:00 pm SHOW START: 6:30 pm\n\nEvent page: https://raymondjamesstadiu
+ m.com/noah-kahan-42927
+URL:https://raymondjamesstadium.com/noah-kahan-42927
+CATEGORIES:concerts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Noah Kahan starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Noah Kahan starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:morgan-wallen-61127-20270611@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270611T213000Z
+DTEND:20270612T003000Z
+SUMMARY:Morgan Wallen
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:June 11\, 2027 parking LOTS: 1:00 pm ticket office: 1:00 pm GAT
+ ES: 4:30 pm SHOW START: 5:30 pm\n\nEvent page: https://raymondjamesstadium
+ .com/morgan-wallen-61127
+URL:https://raymondjamesstadium.com/morgan-wallen-61127
+CATEGORIES:concerts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgan Wallen starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgan Wallen starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:morgan-wallen-61227-20270612@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270612T213000Z
+DTEND:20270613T003000Z
+SUMMARY:Morgan Wallen
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:june 12\, 2027 ticket office: 1:00 pm parking LOTS: 1:00 pm GAT
+ ES: 4:30 pm SHOW START: 5:30 pm\n\nEvent page: https://raymondjamesstadium
+ .com/morgan-wallen-61227
+URL:https://raymondjamesstadium.com/morgan-wallen-61227
+CATEGORIES:concerts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgan Wallen starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgan Wallen starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forrest-frank-7927-20270709@rj-stadium-calendar
+DTSTAMP:20261219T135824Z
+DTSTART:20270709T230000Z
+DTEND:20270710T020000Z
+SUMMARY:Forrest Frank
+LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
+DESCRIPTION:july 9\, 2027 parking LOTS: 4:00 pm ticket office: tbd GATES: 5
+ :30 pm SHOW START: 7:00 pm\n\nEvent page: https://raymondjamesstadium.com/
+ forrest-frank-7927
+URL:https://raymondjamesstadium.com/forrest-frank-7927
+CATEGORIES:concerts
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forrest Frank starts in 3 hours
+TRIGGER:-PT180M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Forrest Frank starts in 1 hour
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
