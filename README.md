@@ -15,7 +15,7 @@ files to `public/`:
 |---|---|
 | `all.ics` | every event |
 | `bucs.ics`, `college-football.ics`, `concerts.ics`, `motorsports.ics`, `other.ics` | one feed per type: subscribe only to the ones you want |
-| `index.html` | the page to open on the phone: tap-to-subscribe links + the "Remove Alerts" instruction |
+| `index.html` | the page to open on the phone: tap-to-subscribe links + how to keep or switch off the reminders |
 | `events.json` | state: keeps finished events visible for 60 days after they drop off the site |
 | `test.ics` | only with `--test-event HOURS`: one fake event to check the alerts on a real iPhone |
 

@@ -289,10 +289,15 @@ INDEX_HTML = """<!doctype html>
 <p>Tap a calendar to add it to your iPhone. Add only the ones you want; each
 shows up as its own calendar you can switch on and off.</p>
 {links}
-<h2>Get the 3-hour and 1-hour alerts</h2>
+<h2>Reminders</h2>
+<p>Every event comes with a reminder 3 hours and 1 hour before it starts.</p>
 <ol>
- <li>After subscribing, open <b>Settings → Apps → Calendar → Accounts → Subscribed Calendars</b> and tap the calendar.</li>
- <li>Turn <b>Remove Alerts</b> off. (iPhone strips alerts from subscribed calendars unless you do this.)</li>
+ <li>When subscribing, choose <b>On My iPhone</b> as the Account instead of iCloud.
+     Calendars kept in iCloud can lose their reminders. If you see a
+     <b>Remove Alerts</b> option, leave it off.</li>
+ <li>To turn reminders on or off for one calendar: in the Calendar app tap
+     <b>Calendars</b>, then the <b>ⓘ</b> next to the calendar, and switch
+     <b>Event Alerts</b>.</li>
 </ol>
 <p><small>Updated daily from raymondjamesstadium.com. Last update: {updated}.
 {count} upcoming events. Events whose time isn't announced yet show as all-day
