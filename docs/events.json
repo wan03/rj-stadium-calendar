@@ -1,16 +1,5 @@
 [
  {
-  "id": "bucs-vs-saints-2026",
-  "title": "Bucs vs Saints",
-  "type": "bucs",
-  "days": [
-   "2026-12-20"
-  ],
-  "start": "13:00",
-  "url": "https://raymondjamesstadium.com/bucs-vs-saints-2026",
-  "details": "december 20, 2026 Parking: 9:30 am Team Store: 9:30 am Ticket Office: 10:00 am Suite & Club Gates: 10:30 am Gates: 11:30 am Kickoff: 1:00 pm"
- },
- {
   "id": "reliaquest-123126",
   "title": "ReliaQuest",
   "type": "college-football",
@@ -144,5 +133,16 @@
   "start": "19:00",
   "url": "https://raymondjamesstadium.com/forrest-frank-7927",
   "details": "july 9, 2027 parking LOTS: 4:00 pm ticket office: tbd GATES: 5:30 pm SHOW START: 7:00 pm"
+ },
+ {
+  "id": "bucs-vs-saints-2026",
+  "title": "Bucs vs Saints",
+  "type": "bucs",
+  "days": [
+   "2026-12-20"
+  ],
+  "start": "13:00",
+  "url": "https://raymondjamesstadium.com/bucs-vs-saints-2026",
+  "details": "december 20, 2026 Parking: 9:30 am Team Store: 9:30 am Ticket Office: 10:00 am Suite & Club Gates: 10:30 am Gates: 11:30 am Kickoff: 1:00 pm"
  }
 ]
