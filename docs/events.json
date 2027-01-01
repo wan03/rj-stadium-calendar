@@ -1,16 +1,5 @@
 [
  {
-  "id": "reliaquest-123126",
-  "title": "ReliaQuest",
-  "type": "college-football",
-  "days": [
-   "2026-12-31"
-  ],
-  "start": "12:00",
-  "url": "https://raymondjamesstadium.com/reliaquest-123126",
-  "details": "DECEMBER 31, 2026 Parking Lots Open: 8:00 am Ticket office open: 9:00 am Bowl bash: 9:00 am Gates Open: 10:30 am Kickoff: 12:00 PM CLICK HERE FOR MORE INFORMATION"
- },
- {
   "id": "bucs-vs-rams-2026",
   "title": "Bucs vs Rams",
   "type": "bucs",
@@ -133,6 +122,17 @@
   "start": "19:00",
   "url": "https://raymondjamesstadium.com/forrest-frank-7927",
   "details": "july 9, 2027 parking LOTS: 4:00 pm ticket office: tbd GATES: 5:30 pm SHOW START: 7:00 pm"
+ },
+ {
+  "id": "reliaquest-123126",
+  "title": "ReliaQuest",
+  "type": "college-football",
+  "days": [
+   "2026-12-31"
+  ],
+  "start": "12:00",
+  "url": "https://raymondjamesstadium.com/reliaquest-123126",
+  "details": "DECEMBER 31, 2026 Parking Lots Open: 8:00 am Ticket office open: 9:00 am Bowl bash: 9:00 am Gates Open: 10:30 am Kickoff: 12:00 PM CLICK HERE FOR MORE INFORMATION"
  },
  {
   "id": "bucs-vs-saints-2026",
